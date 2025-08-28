@@ -1,0 +1,24 @@
+public class TwoStaticMethosd {
+
+    // Static method 1
+    public static int methodOne() {
+        int localVar = 10;  // Local variable named 'localVar'
+        localVar *= 2;
+        System.out.println("Value of localVar in methodOne: " + localVar);
+        return localVar;
+    }
+
+    // Static method 2
+    public static int methodTwo() {
+        int localVar = 20;  // Local variable named 'localVar'
+        localVar += 5;
+        System.out.println("Value of localVar in methodTwo: " + localVar);
+        return localVar;
+    }
+
+    // Main method to run the program
+    public static void main(String[] args) {
+        methodOne();  // Call the first static method
+        methodTwo();  // Call the second static method
+    }
+}
